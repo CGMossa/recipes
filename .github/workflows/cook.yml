@@ -36,7 +36,7 @@ jobs:
         os: [ 'macos-13', 'macos-14' ]
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v6
 
       - name: Remove local stuff
         run: |
@@ -107,7 +107,7 @@ jobs:
         run: perl scripts/mkdist.pl
 
       - name: Upload distribution as artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dist-darwin${{ env.OS_VER }}-${{ env.ARCH }}
           path: dist
